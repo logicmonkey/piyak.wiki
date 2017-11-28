@@ -1,4 +1,4 @@
-This is probably not a great front page for a wiki, but...
+# Background
 
 The Lawler Kayak Ergo is a piece of gym/physical training equipment amounting to a flywheel with a kayak paddle shaft attached. You can paddle it like you would a kayak and the feeling is remarkably similar to paddling a K1 race boat on flat water. The trainer pre-dates sophisticated telemetry and data acquisition.
 
@@ -10,7 +10,10 @@ This model is adequate provided the same machine is used regularly by the same a
 
 That said we have physics, maths and a computer at our disposal, so a better model can be developed.
 
-As an electronics engineer, the energy being put into a flywheel though a periodic source feels very much like a signal being applied to the very simplest of circuits - a two terminal RC circuit for example:
+***
+# A Better Model
+
+As an electronics engineer, the energy being put into a flywheel though a periodic source feels very much like a signal being applied to the very simplest of circuits - a two terminal RC circuit:
 
 TODO IMAGE
 
