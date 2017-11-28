@@ -1,6 +1,6 @@
 # Background
 
-The Lawler Kayak Ergo is a piece of gym/physical training equipment amounting to a flywheel with a kayak paddle shaft attached. You can paddle it like you would a kayak and the feeling is remarkably similar to paddling a K1 race boat on flat water. The trainer pre-dates sophisticated telemetry and data acquisition.
+The Lawler Kayak Ergo is a piece of gym/physical training equipment comprised of a flywheel with a kayak paddle shaft attached. You can paddle it like you would a kayak and the feeling is remarkably similar to paddling a K1 race boat on flat water. The trainer pre-dates sophisticated telemetry and data acquisition.
 
 Trainers with data acquisition are available, but they are expensive and it seemed a good idea to retro fit affordable electronics to legacy machines such as the Lawler Ergo.
 
