@@ -30,3 +30,13 @@ Back in the electronic analogy, we're applying short pulses to our RC circuit. I
 rc.py tries to demonstrate graphically what I've described above.
 
 [[images/rc_response.png]]
+
+With an input amplitude of 1.0, the blue trace averages out at 0.5 because the input is pulsed high and low on alternate time units right up to time=90. The pulses stop and the output value decays back to zero.
+
+The green trace shows a 1.0 input at time 0 and held there until time=50 after which it is removed and the output decays back to zero.
+
+Notice the similarity with the captured results from a short play on the ergo:
+
+[[images/captured.png]]
+
+With some tweaks to equations and damping coefficients it should be possible to arrive a better model for the ergo.
