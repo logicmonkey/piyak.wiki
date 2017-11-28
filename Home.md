@@ -14,6 +14,16 @@ As an electronics engineer, the energy being put into a flywheel though a period
 
 TODO IMAGE
 
-The switch closes to apply a voltage to the capacitor C through a resistance R. Current through a resistor is directly proportional to the voltage across it (Ohm's Law), but the current into a capacitor is proportional to the rate of change of the voltage - i.e. the first derivative. So we have a first order linear differential equation to solve.
+The switch closes to apply a voltage to the capacitor C through a resistance R. Current through a resistor is directly proportional to the voltage across it (Ohm's Law), but the current into a capacitor is proportional to the rate of change of the voltage - i.e. the first derivative. So we have a first order linear differential equation to solve. Luckily this amounts to solving just y'+y=0 (the natural response or homogeneous equation) and y'+y=V (the forced response or particular equation). Any undergraduate text will show you this is an exponential.
+
+The voltage across the capacitor rises exponentially and then slows down as the target voltage is approached.
+
+This is analogous to the ergo's flywheel accelerating from rest to some top speed dictated by the torque applied through pulling the rope attached to its axle.
+
+Now what if rather than one long strong pull on the rope, we apply a sequence of pulls with short duration? The flywheel will never achieve its full speed before we stop pulling and wait until we can apply the next pull. During that stop time, the flywheel decelerates. This is effectively what we are doing when paddling a kayak - there is a gap between pulls on either side.
+
+Back in the electronic analogy, we're applying short pulses to our RC circuit. If we only apply the voltage 50% of the time, we only achieve an average output voltage which is 50% of our input. This is the steady-state response.
+
+rc.py tries to demonstrate graphically what I've described above. CURRENTLY ONLY ON dev BRANCH
 
 TODO COMPLETE THIS
