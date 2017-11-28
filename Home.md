@@ -1,1 +1,19 @@
-Welcome to the piyak wiki!
+This is probably not a great front page for a wiki, but...
+
+The Lawler Kayak Ergo is a piece of gym/physical training equipment amounting to a flywheel with a kayak paddle shaft attached. You can paddle it like you would a kayak and the feeling is remarkably similar to paddling a K1 race boat on flat water. The trainer pre-dates sophisticated telemetry and data acquisition.
+
+Trainers with data acquisition are available, but they are expensive and it seemed a good idea to retro fit affordable electronics to legacy machines such as the Lawler Ergo.
+
+The initial Piyak software runs on a Raspberry Pi using Python and the Kivy GUI library. The model used is naively simple. Flywheel revs are timed and counted. From this a distance and speed is calculated based upon subjective feelings of perceived effort and level of fatigue when performing on the water. It's pretty much as simple as 1 km takes me 5'30" on the water, and 750 rpm on the ergo feels like a similar intensity of effort.
+
+This model is adequate provided the same machine is used regularly by the same athlete. Training progress can be monitored over time and the level of performance/effort during a session can be gauged from the numbers on screen.
+
+That said we have physics, maths and a computer at our disposal, so a better model can be developed.
+
+As an electronics engineer, the energy being put into a flywheel though a periodic source feels very much like a signal being applied to the very simplest of circuits - a two terminal RC circuit for example:
+
+TODO IMAGE
+
+The switch closes to apply a voltage to the capacitor C through a resistance R. Current through a resistor is directly proportional to the voltage across it (Ohm's Law), but the current into a capacitor is proportional to the rate of change of the voltage - i.e. the first derivative. So we have a first order linear differential equation to solve.
+
+TODO COMPLETE THIS
